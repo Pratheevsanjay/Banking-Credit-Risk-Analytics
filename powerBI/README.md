@@ -29,7 +29,7 @@ The analysis focuses on the following business questions:
 | Data Source | UCI Machine Learning Repository |
 | Total Records | 30,000 |
 | Total Columns | 29 |
-| Target Variable | default payment next month |
+| Target Variable | `default payment next month` |
 | File Format | CSV |
 
 ### Dataset Features
@@ -142,6 +142,7 @@ These figures represent descriptive differences and should not be interpreted as
 The interactive dashboard contains the following visualisations:
 
 ### KPI Cards
+
 - Total Customers
 - Default Customers
 - Non-Default Customers
@@ -192,14 +193,14 @@ Helps maintain the correct order of utilization categories.
 
 **Total Customers**
 
-```DAX
+```dax
 Total Customers =
 COUNT(Credit_Risk_Data[ID])
 ```
 
 **Default Customers**
 
-```DAX
+```dax
 Default Customers =
 CALCULATE(
     COUNT(Credit_Risk_Data[ID]),
@@ -209,7 +210,7 @@ CALCULATE(
 
 **Default Rate**
 
-```DAX
+```dax
 Default Rate =
 DIVIDE(
     [Default Customers],
@@ -231,7 +232,7 @@ DIVIDE(
 
 1. Download or clone this GitHub repository.
 2. Open the `powerBI` folder.
-3. Open the Power BI `.pbix` file using Power BI Desktop.
+3. Open `Banking-Credit-Risk-Analytics.pbix` using Power BI Desktop.
 4. If the data source cannot be found, open **Transform Data → Source**.
 5. Update the CSV file path to your local cleaned dataset.
 6. Select **Refresh** to load the data.

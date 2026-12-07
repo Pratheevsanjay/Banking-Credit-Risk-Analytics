@@ -129,7 +129,7 @@ Developed an interactive Power BI dashboard to analyse credit card customer defa
 - Gender
 - Credit Limit Group
 
-**Dashboard File:** `powerBI/Banking_Credit_Risk_Analytics_Dark.pbix`
+**Dashboard File:** `powerBI/powerBI/Banking-Credit-Risk-Analytics.pbix`
 
 **Dashboard Documentation:** `powerBI/README.md`
 
